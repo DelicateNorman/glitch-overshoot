@@ -1,0 +1,21 @@
+Two-rate threshold, moment identities and all three peak coefficients passed.
+Variance 3/8 endpoint test value 32/51
+Variance 19/40 endpoint test value 0
+Variance 1/2 endpoint test value -1/7
+1 3 rates, excess / sigma^3 [0.030031664580246 +/- 4.67e-16]
+2 2 rates, excess / sigma^3 [0.023568458219788 +/- 5.75e-17]
+3 3 rates, excess / sigma^3 [0.029822252971087 +/- 2.67e-17]
+4 2 rates, excess / sigma^3 [0.023570225862775 +/- 1.23e-16]
+5 3 rates, excess / sigma^3 [0.029814241607045 +/- 1.29e-16]
+6 2 rates, excess / sigma^3 [0.023570226039552 +/- 4.18e-16]
+7 3 rates, excess / sigma^3 [0.029814239699997 +/- 2.38e-16]
+8 2 rates, excess / sigma^3 [0.023570226039552 +/- 4.16e-16]
+9 3 rates, excess / sigma^3 [0.029814239699997 +/- 1.96e-16]
+10 2 rates, excess / sigma^3 [0.023570226039552 +/- 4.16e-16]
+11 3 rates, excess / sigma^3 [0.029814239699997 +/- 1.96e-16]
+12 2 rates, excess / sigma^3 [0.023570226039552 +/- 4.16e-16]
+13 3 rates, excess / sigma^3 [0.0045352632449915 +/- 4.89e-17]
+14 3 rates, excess / sigma^3 [0.0013755627504523 +/- 2.80e-17]
+15 3 rates, excess / sigma^3 [0.00022424744012860 +/- 4.95e-18]
+Rejected nine invalid or nonpositive examples.
+Partial fractions: 15 cases, max relative difference from ball midpoint 3.1197e-93
